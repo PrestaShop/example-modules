@@ -1,0 +1,17 @@
+{
+    "name": "prestashop/demopdftemplates",
+    "description": "Demonstration of the hooks customizing the Twig templates of the PDF documents.",
+    "license": "AFL-3.0",
+    "authors": [
+        {
+            "name": "PrestaShop Core Team"
+        }
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+    "config": {
+        "prepend-autoloader": false
+    },
+    "type": "prestashop-module"
+}

@@ -1,0 +1,30 @@
+{#
+ # Replaces the core invoice/note-tab template (see DemoPdfTemplates::hookActionPdfTemplatePathModifier()).
+ # Same variables as the core template: order_invoice_note, order, currency_iso_code...
+ #}
+<tr>
+    <td colspan="12" height="10">&nbsp;</td>
+</tr>
+
+<tr>
+    <td colspan="6" class="left">
+        <table id="note-tab" style="width: 100%">
+            <thead>
+                <tr>
+                    <th class="header small">{{ 'Returns'|trans({}, 'Modules.Demopdftemplates.Pdf') }}</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="left white">{{ 'Products can be returned within 30 days of delivery.'|trans({}, 'Modules.Demopdftemplates.Pdf') }}</td>
+                </tr>
+                {% if order_invoice_note %}
+                    <tr>
+                        <td class="left white">{{ order_invoice_note }}</td>
+                    </tr>
+                {% endif %}
+            </tbody>
+        </table>
+    </td>
+    <td colspan="1">&nbsp;</td>
+</tr>
